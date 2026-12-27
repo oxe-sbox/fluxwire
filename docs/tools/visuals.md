@@ -6,9 +6,9 @@
 
 ## Lamp
 
-<img src="../../images/tools/lamp.jpg" alt="The Lamp tool's page" width="300" align="right">
-
 Lights up while On. Color is RGB 0-1; unconnected uses the lamp's own color.
+
+<img src="../../images/tools/lamp.jpg" alt="The Lamp tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -37,13 +37,11 @@ Lights up while On. Color is RGB 0-1; unconnected uses the lamp's own color.
 
 **Models** (5): Ceiling light, Bulb, Flat ceiling light, Projector, Strip light
 
-<br clear="right">
-
 ## Indicator
 
-<img src="../../images/tools/indicator.jpg" alt="The Indicator tool's page" width="300" align="right">
-
 A small light that fades between two colors as Value goes from 0 to 1. A wired Color (RGB 0-1) takes the place of the second one. Casts no light.
+
+<img src="../../images/tools/indicator.jpg" alt="The Indicator tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -63,13 +61,11 @@ A small light that fades between two colors as Value goes from 0 to 1. A wired C
 
 **Models** (5): Bar, Beacon, Round, Pilot light, Square
 
-<br clear="right">
-
 ## HUD Indicator
 
-<img src="../../images/tools/hud.jpg" alt="The HUD Indicator tool's page" width="300" align="right">
-
 Shows Value, or Text when Text is not empty, on the screen of the player who placed it, and of whoever sits in a seat of the same contraption. Its tool gives the value a unit, decimals, a colour and a bar.
+
+<img src="../../images/tools/hud.jpg" alt="The HUD Indicator tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -91,13 +87,11 @@ Shows Value, or Text when Text is not empty, on the screen of the player who pla
 | Bar from |  |
 | Bar to |  |
 
-<br clear="right">
-
 ## Colorer
 
-<img src="../../images/tools/colorer.jpg" alt="The Colorer tool's page" width="300" align="right">
-
 Tints a prop. Color is RGB 0-1, Alpha 0-1. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to, and gives it its own colour back when it leaves. Set to paint along a beam, it paints the prop of yours its beam ends on at every Fire pulse instead, and that colour stays.
+
+<img src="../../images/tools/colorer.jpg" alt="The Colorer tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -117,13 +111,11 @@ Tints a prop. Color is RGB 0-1, Alpha 0-1. Acts on the entity wired to Entity; w
 | Range | How far the beam reaches; the server caps it like a ranger's. |
 | Show beam | Draws the beam to what it hits, for everyone; it flashes when the colorer paints. |
 
-<br clear="right">
-
 ## Materializer
 
-<img src="../../images/tools/materializer.jpg" alt="The Materializer tool's page" width="300" align="right">
-
 Gives a prop the material picked in its tool, or the one named in Material, a .vmat path such as materials/dev/black_grid_8.vmat; empty gives it its own back. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Set to paint along a beam, it gives the material to the prop of yours its beam ends on at every Paint pulse instead, and it stays.
+
+<img src="../../images/tools/materializer.jpg" alt="The Materializer tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -141,13 +133,11 @@ Gives a prop the material picked in its tool, or the one named in Material, a .v
 | Range | How far the beam reaches; the server caps it like a ranger's. |
 | Show beam | Draws the beam to what it hits, for everyone; it flashes when the materializer paints. |
 
-<br clear="right">
-
 ## Cam Controller
 
-<img src="../../images/tools/camera.jpg" alt="The Cam Controller tool's page" width="300" align="right">
-
 While On, moves the view of whoever sits in a seat of the same contraption to Position, looking along Direction, like Wiremod's Cam Controller; with no seat on it, its owner's view. Unwired, it looks out of its own face. FOV above 0 sets the field of view.
+
+<img src="../../images/tools/camera.jpg" alt="The Cam Controller tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -165,13 +155,11 @@ While On, moves the view of whoever sits in a seat of the same contraption to Po
 | `Viewing` | Bool | True while someone looks through it. |
 | `HitPos` | Vector | Where the camera's view lands. |
 
-<br clear="right">
-
 ## Trail
 
-<img src="../../images/tools/trail.jpg" alt="The Trail tool's page" width="300" align="right">
-
 Draws a trail behind itself wherever it moves. Unwired it is on, in the colour, length and width it was placed with; On switches it, Color is RGB 0-1, Length is seconds, Width is in units.
+
+<img src="../../images/tools/trail.jpg" alt="The Trail tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -192,13 +180,11 @@ Draws a trail behind itself wherever it moves. Unwired it is on, in the colour, 
 | End width | How wide the trail is where it ends; 0 tapers to nothing. |
 | Opacity | How solid the trail is; it always fades out towards its end. |
 
-<br clear="right">
-
 ## Decal Painter
 
-<img src="../../images/tools/painter.jpg" alt="The Decal Painter tool's page" width="300" align="right">
-
 Paints its decal where its beam ends on every Paint pulse, at most ten a second: on the map or on a prop of yours, never on a player. It keeps its newest decals and takes the oldest away; Clear takes all of them. Count is how many there are.
+
+<img src="../../images/tools/painter.jpg" alt="The Decal Painter tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -224,5 +210,3 @@ Paints its decal where its beam ends on every Paint pulse, at most ten a second:
 | Show beam | Draws the beam to what it hits, for everyone; it flashes when the painter paints. |
 | Sound | Its spray when it paints. |
 | Tint |  |
-
-<br clear="right">

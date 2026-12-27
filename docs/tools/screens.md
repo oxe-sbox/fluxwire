@@ -6,9 +6,9 @@
 
 ## Display
 
-<img src="../../images/tools/display.jpg" alt="The Display tool's page" width="300" align="right">
-
 Shows Value, or Text when Text is not empty; with two values on, Value2 below it.
+
+<img src="../../images/tools/display.jpg" alt="The Display tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -31,13 +31,11 @@ Shows Value, or Text when Text is not empty; with two values on, Value2 below it
 | Second heading |  |
 | Two values | Value2 under Value, each in half of the screen. |
 
-<br clear="right">
-
 ## Text Screen
 
-<img src="../../images/tools/text_screen.jpg" alt="The Text Screen tool's page" width="300" align="right">
-
 Shows Text in lines; <br> or a newline starts the next one. While Text is empty, the text set in its tool. Color and Background are RGB 0-1; unconnected uses the screen's own.
+
+<img src="../../images/tools/text_screen.jpg" alt="The Text Screen tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -59,13 +57,11 @@ Shows Text in lines; <br> or a newline starts the next one. While Text is empty,
 | Text colour |  |
 | Text size | At 1 fifteen lines fit the screen, at 15 a single one. |
 
-<br clear="right">
-
 ## Screen
 
-<img src="../../images/tools/screen.jpg" alt="The Screen tool's page" width="300" align="right">
-
 Shows a layout of texts, boxes, bars, circles and lines. Every property of a shape can follow a wire input. Pressing use on it is a touch: TouchX and TouchY say where, in the layout's units, Touched pulses, Touching stays on while held, Toucher names who.
+
+<img src="../../images/tools/screen.jpg" alt="The Screen tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -77,13 +73,11 @@ Shows a layout of texts, boxes, bars, circles and lines. Every property of a sha
 | `Touched` | Trigger | Pulses with every touch: somebody looks at it and presses use. |
 | `Toucher` | Entity | Who touched it last, as an entity. |
 
-<br clear="right">
-
 ## Oscilloscope
 
-<img src="../../images/tools/oscilloscope.jpg" alt="The Oscilloscope tool's page" width="300" align="right">
-
 Draws a glowing trace of the point X, Y (-1 to 1 each, 0 in the middle) over the last seconds, like Wiremod's oscilloscope. While Pause is true the trace stands still.
+
+<img src="../../images/tools/oscilloscope.jpg" alt="The Oscilloscope tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -100,13 +94,11 @@ Draws a glowing trace of the point X, Y (-1 to 1 each, 0 in the middle) over the
 | Trace colour |  |
 | Seconds shown | How much time the trace shows before a point has faded. |
 
-<br clear="right">
-
 ## Chip Screen
 
-<img src="../../images/tools/pixel_screen.jpg" alt="The Chip Screen tool's page" width="300" align="right">
-
 Shows the pictures a chip draws with its Render library. Wire Link into a Screen input of the chip, or place the screen on the chip or the chip on the screen: the chip shows a picture with screen:Show( Render.Frame() ) and hears a touch with screen.Touched. 512 by 384 units, shapes, lines and text; only what changed in a picture crosses the network. Pressing use on it is a touch.
+
+<img src="../../images/tools/pixel_screen.jpg" alt="The Chip Screen tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -121,5 +113,3 @@ Shows the pictures a chip draws with its Render library. Wire Link into a Screen
 | Also on the HUD | The picture is also on your screen and on that of whoever sits in a seat of the same contraption, without a background of its own. |
 | HUD position | Which corner of the screen the picture sits in. |
 | HUD size | How large the picture is on the HUD, as a share of its 512 by 384 units. |
-
-<br clear="right">

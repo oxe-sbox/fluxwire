@@ -6,9 +6,9 @@
 
 ## Thruster
 
-<img src="../../images/tools/thruster.jpg" alt="The Thruster tool's page" width="300" align="right">
-
 Pushes what it is attached to into the surface it was placed on. Force is -1..1 of its strength.
+
+<img src="../../images/tools/thruster.jpg" alt="The Thruster tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -28,13 +28,11 @@ Pushes what it is attached to into the surface it was placed on. Force is -1..1 
 
 **Models** (30): Beer cask, Beer keg, Tall beer keg, Bucket, Camera dome, Tin can, Cement mixer, Cola can, Small, Fire extinguisher, Gas cylinder, Wide gas cylinder, Tall gas cylinder, Industrial light, Kick stool, Large, Large nozzle, Medium, Medium nozzle, Oil drum, Park bin, Roof vent, Large roof vent, PVC roof vent, Round roof vent, Wide roof vent, Small nozzle, Studio light, Traffic cone, Water drum
 
-<br clear="right">
-
 ## Vector Thruster
 
-<img src="../../images/tools/vector_thruster.jpg" alt="The Vector Thruster tool's page" width="300" align="right">
-
 Pushes what it is attached to along the Force vector, scaled by its strength and by Mul.
+
+<img src="../../images/tools/vector_thruster.jpg" alt="The Vector Thruster tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -52,13 +50,11 @@ Pushes what it is attached to along the Force vector, scaled by its strength and
 | Strength | Push for a Force vector of length 1; the server caps it. |
 | World axes | Off: Force is relative to the thruster. On: Force is in world axes. |
 
-<br clear="right">
-
 ## Freezer
 
-<img src="../../images/tools/freezer.jpg" alt="The Freezer tool's page" width="300" align="right">
-
 Freezes a prop while Freeze is true. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Set to the whole contraption, it freezes everything joined to that prop that is yours.
+
+<img src="../../images/tools/freezer.jpg" alt="The Freezer tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -75,13 +71,11 @@ Freezes a prop while Freeze is true. Acts on the entity wired to Entity; with no
 | Whole contraption | Freezes everything joined to the prop that is yours, not only the prop itself. |
 | Sound | Its click when it freezes and lets go. |
 
-<br clear="right">
-
 ## Forcer
 
-<img src="../../images/tools/forcer.jpg" alt="The Forcer tool's page" width="300" align="right">
-
 Pushes whatever is in front of it. Force is -1..1 of its strength; negative pulls. Length above 0 reaches that far instead of the range it was placed with. Its tool sets whether it pushes at the point its beam ends on or through the middle, and whether it recoils.
+
+<img src="../../images/tools/forcer.jpg" alt="The Forcer tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -100,13 +94,11 @@ Pushes whatever is in front of it. Force is -1..1 of its strength; negative pull
 | Push at the centre | The push goes through the middle of what it hits, which moves without turning. Off: at the point the beam ends on. |
 | Recoil | What the forcer sits on is pushed the other way as hard. |
 
-<br clear="right">
-
 ## Explosive
 
-<img src="../../images/tools/explosive.jpg" alt="The Explosive tool's page" width="300" align="right">
-
 Explodes when Detonate turns true, and is gone. Damage counts as its owner's: the server's PvP rule applies. Set to chain reaction in its tool, an explosion that reaches it sets it off too.
+
+<img src="../../images/tools/explosive.jpg" alt="The Explosive tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -127,13 +119,11 @@ Explodes when Detonate turns true, and is gone. Damage counts as its owner's: th
 
 **Models** (2): Dynamite, Oil drum
 
-<br clear="right">
-
 ## Weight
 
-<img src="../../images/tools/weight.jpg" alt="The Weight tool's page" width="300" align="right">
-
 Sets the mass of a prop of yours, in kg, while Weight is above 0; 0 gives the prop its own mass back. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Mass is what the prop weighs now.
+
+<img src="../../images/tools/weight.jpg" alt="The Weight tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -154,13 +144,11 @@ Sets the mass of a prop of yours, in kg, while Weight is above 0; 0 gives the pr
 |---|---|
 | Weight | The prop's mass in kg from the moment the weight is placed; 0 leaves its own. A wire into Weight takes over. |
 
-<br clear="right">
-
 ## Gimbal
 
-<img src="../../images/tools/gimbal.jpg" alt="The Gimbal tool's page" width="300" align="right">
-
 While On, turns itself so its top points at Target — and with it the parts placed on it, such as a turret. With a turn speed set in its tool it turns that fast and no faster; OnTarget is true once it points there.
+
+<img src="../../images/tools/gimbal.jpg" alt="The Gimbal tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -181,13 +169,11 @@ While On, turns itself so its top points at Target — and with it the parts pla
 |---|---|
 | Turn speed | Degrees a second it turns at most; 0 points at its target at once. |
 
-<br clear="right">
-
 ## Grabber
 
-<img src="../../images/tools/grabber.jpg" alt="The Grabber tool's page" width="300" align="right">
-
 Welds the prop in front of it to itself while Grab is true and lets go when it turns false: the hand of a crane or a claw. Only props you may edit, never a player. Its tool can take gravity off what it holds.
+
+<img src="../../images/tools/grabber.jpg" alt="The Grabber tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -211,13 +197,11 @@ Welds the prop in front of it to itself while Grab is true and lets go when it t
 | No gravity while held | What it holds does not fall until it lets go: gravity does not pull on the load. |
 | Sound | Its click when it grabs and lets go. |
 
-<br clear="right">
-
 ## Teleporter
 
-<img src="../../images/tools/teleporter.jpg" alt="The Teleporter tool's page" width="300" align="right">
-
 Moves the prop it sits on, with everything joined to it, to Position when Teleport pulses, and with Angles wired turns it to those angles. Only props of yours. Ready is false while it rests after a jump; Teleported pulses when it has moved, Failed when a jump was refused. Acts on the entity wired to Entity instead of the prop it sits on.
+
+<img src="../../images/tools/teleporter.jpg" alt="The Teleporter tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -243,13 +227,11 @@ Moves the prop it sits on, with everything joined to it, to Position when Telepo
 | Effect | A jump shows a burst at both ends. |
 | Sound | A jump is heard where it leaves and where it arrives, and a refused one at the teleporter. |
 
-<br clear="right">
-
 ## Prop Spawner
 
-<img src="../../images/tools/prop_spawner.jpg" alt="The Prop Spawner tool's page" width="300" align="right">
-
 Spawns a copy of the prop it sits on when Spawn pulses, like Wiremod's Prop Spawner: above itself, or at Position when that is wired. Only props of yours are copied. The copies are your props; they go with the part, on Clear, and after the seconds set in the tool.
+
+<img src="../../images/tools/prop_spawner.jpg" alt="The Prop Spawner tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -276,13 +258,11 @@ Spawns a copy of the prop it sits on when Spawn pulses, like Wiremod's Prop Spaw
 | Seconds a copy stays | 0: it stays until Clear pulses or the spawner goes. |
 | Sound | Its sound when a copy appears. |
 
-<br clear="right">
-
 ## Wheel
 
-<img src="../../images/tools/wheel.jpg" alt="The Wheel tool's page" width="300" align="right">
-
 A wheel on an axle, joined to the prop it was placed on. Throttle is -1..1 of its speed, Brake holds it, Steer is -1..1 of its steer angle. RPM is how fast it turns.
+
+<img src="../../images/tools/wheel.jpg" alt="The Wheel tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -308,13 +288,11 @@ A wheel on an axle, joined to the prop it was placed on. Throttle is -1..1 of it
 | Steer angle | How far Steer 1 turns it, in degrees. |
 | Grip | The tyre's friction; 0 leaves it what its surface gives it. |
 
-<br clear="right">
-
 ## Hoverball
 
-<img src="../../images/tools/hoverball.jpg" alt="The Hoverball tool's page" width="300" align="right">
-
 Holds what it is attached to at a height while On, like Wiremod's hoverball: gravity does not pull on it then. It holds the height it has when it is switched on, Climb moves that height up and down, and a new Target is the height itself, in world units. Height is where it is, Target the height it holds.
+
+<img src="../../images/tools/hoverball.jpg" alt="The Hoverball tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -339,13 +317,11 @@ Holds what it is attached to at a height while On, like Wiremod's hoverball: gra
 | Climb speed | How fast Climb moves the height at 1, in units a second. |
 | Air resistance | Above 0 it also slows sideways and reaches its height more stiffly. |
 
-<br clear="right">
-
 ## Clutch
 
-<img src="../../images/tools/clutch.jpg" alt="The Clutch tool's page" width="300" align="right">
-
 Friction against turning between the prop it sits on and the prop it is linked to with its tool's right click, like Wiremod's clutch. A Grip of 0 lets the two turn freely against each other, 1 holds them with all its strength; nothing holds where they are. Placed on the world it brakes the linked prop. Slip is how fast the two turn against each other.
+
+<img src="../../images/tools/clutch.jpg" alt="The Clutch tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -365,5 +341,3 @@ Friction against turning between the prop it sits on and the prop it is linked t
 |---|---|
 | Strength | How hard it holds at a Grip of 1; counts in the lighter prop's mass, so small props and large ones are held alike. |
 | Grip at start | The grip while no wire feeds Grip. |
-
-<br clear="right">

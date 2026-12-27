@@ -6,9 +6,9 @@
 
 ## Turret
 
-<img src="../../images/tools/turret.jpg" alt="The Turret tool's page" width="300" align="right">
-
 Fires along its barrel while Fire is true, at the rate, damage and spread set when it was placed; Shoot fires once per pulse, no faster than that rate. Damage counts as its owner's: the server's PvP rule applies. Fired pulses with every shot; HitEntity and HitPos are what and where its last shot hit.
+
+<img src="../../images/tools/turret.jpg" alt="The Turret tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -40,13 +40,11 @@ Fires along its barrel while Fire is true, at the rate, damage and spread set wh
 
 **Models** (13): Cannon, Colt 1911, SMG, M4A1, M700, Magnum, Minigun, MP5, Recoilless rifle, Rifle, Shotgun, M4 shotgun, USP
 
-<br clear="right">
-
 ## Igniter
 
-<img src="../../images/tools/igniter.jpg" alt="The Igniter tool's page" width="300" align="right">
-
 Sets fire to what is in front of it when Ignite turns true: a prop, an NPC or a vehicle, never a player. What burns already goes on burning. An Extinguish pulse puts out what is in front of it. With a burn time set in its tool it puts its own fire out after that long.
+
+<img src="../../images/tools/igniter.jpg" alt="The Igniter tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -66,13 +64,11 @@ Sets fire to what is in front of it when Ignite turns true: a prop, an NPC or a 
 
 **Models** (4): Burner, Fire extinguisher, Gas cylinder, Petrol can
 
-<br clear="right">
-
 ## Sound Emitter
 
-<img src="../../images/tools/sound.jpg" alt="The Sound Emitter tool's page" width="300" align="right">
-
 Plays its sound once on every Play pulse, and over and over while On is true; Stop ends it. Pitch 1 is normal. A text wired to Sound names another of the game's sound events, such as sounds/error.sound, in place of the one picked in its tool. Duration is the sound's length in seconds, Playing is true while it is heard.
+
+<img src="../../images/tools/sound.jpg" alt="The Sound Emitter tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -98,13 +94,11 @@ Plays its sound once on every Play pulse, and over and over while On is true; St
 |---|---|
 | Range | How far it is heard: the sound fades towards this distance. |
 
-<br clear="right">
-
 ## User
 
-<img src="../../images/tools/user.jpg" alt="The User tool's page" width="300" align="right">
-
 Presses what is in front of it — a button, a door — while Fire is true, as a player holding Use. Seats only take players.
+
+<img src="../../images/tools/user.jpg" alt="The User tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -119,5 +113,3 @@ Presses what is in front of it — a button, a door — while Fire is true, as a
 | Pressing from the start | Holds Use on what is in front of it from the moment it is placed; a wire into Fire takes over. |
 | Range | How far it reaches; the server caps it like a ranger's beam. |
 | Show beam | Draws the beam to what it hits, for everyone; bright while it presses. |
-
-<br clear="right">

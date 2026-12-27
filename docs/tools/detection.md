@@ -6,9 +6,9 @@
 
 ## Ranger
 
-<img src="../../images/tools/ranger.jpg" alt="The Ranger tool's page" width="300" align="right">
-
 Measures the distance to whatever is in front of it. Normal is the surface's direction where it hit, Entity what it hit. Length above 0 reaches that far instead of the range it was placed with. Its tool can make it read 0 without a hit, pass through the map, or end on water.
+
+<img src="../../images/tools/ranger.jpg" alt="The Ranger tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -36,13 +36,11 @@ Measures the distance to whatever is in front of it. Normal is the surface's dir
 | Ignore the map | The beam passes through the map and ends only on things. |
 | Hit water | The beam ends on water; Entity is then empty. |
 
-<br clear="right">
-
 ## GPS
 
-<img src="../../images/tools/gps.jpg" alt="The GPS tool's page" width="300" align="right">
-
 Its own position in the world.
+
+<img src="../../images/tools/gps.jpg" alt="The GPS tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -50,13 +48,11 @@ Its own position in the world.
 |---|---|---|
 | `Position` | Vector | Its own position in world coordinates. |
 
-<br clear="right">
-
 ## Speedometer
 
-<img src="../../images/tools/speedometer.jpg" alt="The Speedometer tool's page" width="300" align="right">
-
 How fast it is moving, and how fast it turns (degrees a second around each axis). Its tool sets the unit and whether Velocity counts along its own axes.
+
+<img src="../../images/tools/speedometer.jpg" alt="The Speedometer tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -73,13 +69,11 @@ How fast it is moving, and how fast it turns (degrees a second around each axis)
 | Unit | What Speed and Velocity count in: the game's units a second, km/h or mph. |
 | Own axes | Velocity along the part's own axes and not the world's: a car reads its forward speed whichever way it points. |
 
-<br clear="right">
-
 ## Gyroscope
 
-<img src="../../images/tools/gyroscope.jpg" alt="The Gyroscope tool's page" width="300" align="right">
-
 Its own rotation in degrees. Angles is all three as one vector.
+
+<img src="../../images/tools/gyroscope.jpg" alt="The Gyroscope tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -96,13 +90,11 @@ Its own rotation in degrees. Angles is all three as one vector.
 |---|---|
 | 0 to 360 | Angles from 0 to 360 instead of -180 to 180. |
 
-<br clear="right">
-
 ## Target Finder
 
-<img src="../../images/tools/target_finder.jpg" alt="The Target Finder tool's page" width="300" align="right">
-
 Finds the nearest player, NPC or prop in range, as its Targets setting says. Entity is the target itself, for an Entity Probe or the Entity gates. Count is how many are in range, Entities all of them as an array, the nearest first. While Hold is true it keeps its target as long as that stays in range.
+
+<img src="../../images/tools/target_finder.jpg" alt="The Target Finder tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -133,13 +125,11 @@ Finds the nearest player, NPC or prop in range, as its Targets setting says. Ent
 | Range | How far it looks; the server caps it. |
 | Looks for | Whether it finds players, NPCs, props or everything that can move. |
 
-<br clear="right">
-
 ## Entity Probe
 
-<img src="../../images/tools/entity_probe.jpg" alt="The Entity Probe tool's page" width="300" align="right">
-
 Tells everything about one thing: the entity wired to Entity (from a Target Finder, a Ranger, a Pod Controller), or with nothing wired the object it sits on. Kind is Player, NPC, Prop, Vehicle or Other; SteamId only a player has; Owner is the player a prop belongs to. With its tool's right click it reads another prop of yours instead.
+
+<img src="../../images/tools/entity_probe.jpg" alt="The Entity Probe tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -170,13 +160,11 @@ Tells everything about one thing: the entity wired to Entity (from a Target Find
 | `EyePosition` | Vector | A player's or an NPC's eyes; zero for objects. |
 | `AimDirection` | Vector | Where a player or an NPC looks, as a direction; zero for objects. |
 
-<br clear="right">
-
 ## Damage Sensor
 
-<img src="../../images/tools/damage_sensor.jpg" alt="The Damage Sensor tool's page" width="300" align="right">
-
 Hit pulses when the prop it sits on or a prop linked to it takes damage — right click the sensor with its tool, then props of yours, to link them. Damage is the last hit, Total the sum, Position where it struck, Attacker who dealt it. Reset sets Total back to 0.
+
+<img src="../../images/tools/damage_sensor.jpg" alt="The Damage Sensor tool's page in the spawn menu" width="320">
 
 **Inputs**
 
@@ -194,13 +182,11 @@ Hit pulses when the prop it sits on or a prop linked to it takes damage — righ
 | `Attacker` | Entity | Who dealt the last hit, as an entity; none if nobody did. |
 | `Position` | Vector | Where the last hit struck, in world coordinates. |
 
-<br clear="right">
-
 ## Trigger
 
-<img src="../../images/tools/trigger.jpg" alt="The Trigger tool's page" width="300" align="right">
-
 Watches a box standing on it. Occupied while a player, NPC or prop is inside, as its Looks for setting says; Count is how many. Entity is who came in last, Entities all of them in the order they came. Entered and Left pulse when someone comes or goes. Its tool can move the box away from the part.
+
+<img src="../../images/tools/trigger.jpg" alt="The Trigger tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -227,13 +213,11 @@ Watches a box standing on it. Occupied while a player, NPC or prop is inside, as
 | Looks for | Whether players, NPCs, props or everything that can move sets it off. |
 | Width | The zone's side across the part. |
 
-<br clear="right">
-
 ## Water Sensor
 
-<img src="../../images/tools/water_sensor.jpg" alt="The Water Sensor tool's page" width="300" align="right">
-
 Whether it is under water, and how far below the surface.
+
+<img src="../../images/tools/water_sensor.jpg" alt="The Water Sensor tool's page in the spawn menu" width="320">
 
 **Outputs**
 
@@ -241,5 +225,3 @@ Whether it is under water, and how far below the surface.
 |---|---|---|
 | `InWater` | Bool | True while it is under water. |
 | `Depth` | Number | How far below the water's surface it is, in units; 0 out of the water. |
-
-<br clear="right">
