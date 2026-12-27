@@ -65,7 +65,7 @@ A part with more than one model has a **Model** section with tiles and a large p
 4. Open the spawn menu again, open **Visuals** and click **Lamp**.
 5. Left click on a surface near the button.
 
-<!-- picture to come: ![A Button and a Lamp placed side by side on a table, not wired yet](../images/place-button-and-lamp.jpg) -->
+![A Button and a Lamp placed side by side on the floor, not wired yet](../images/place-button-and-lamp.jpg)
 
 To change a part you already placed, set its tool's page the way you want it and left click the part with that tool. The hint reads **Update Button** and the part takes the settings. Model and size stay as they are.
 
@@ -76,14 +76,14 @@ A wire runs from an output of one part to an input of another. The Button has an
 1. Open the spawn menu and click the first of the three buttons on top of the tool list: **Wire**.
 2. Aim at the lamp. A card opens at the lamp and lists its ports. The input `On` is picked already. If another port is picked, scroll to `On`.
 
-   <!-- picture to come: ![The Wire tool aimed at the lamp: the card lists the lamp's ports and On is picked](../images/wire-first-click.jpg) -->
+   ![The Wire tool aimed at the lamp: the card lists the lamp's ports and On is picked](../images/wire-first-click.jpg)
 
 3. Left click. The hint reads **Start wire here**.
 4. Aim at the button. The card now lists only its outputs. Scroll to `On`.
 5. Left click. The hint reads **Connect**.
 6. Walk up to the button and press it with your use key (`E` unless you bound another key). The lamp lights while you hold the button.
 
-<!-- picture to come: ![The finished wire between button and lamp, and the lamp lit while the button is held](../images/wire-done.jpg) -->
+![The finished wire between button and lamp, and the lamp lit while the button is held](../images/wire-done.jpg)
 
 You can also start at the button and end at the lamp. The Wire tool takes both orders. [Wiring](wiring.md) covers corners, colours and wiring many ports at once.
 
@@ -97,7 +97,7 @@ Hold any FluxWire tool and aim at a part. Its card shows:
 - an arrow on every port that has a wire, and under the picked port where its wires lead,
 - the part's description and the keys the tool in your hand offers.
 
-<!-- picture to come: ![The card of the button with the Wire tool in hand: ports, live values and the wire to the lamp](../images/hover-card.jpg) -->
+![The card of the button with the Wire tool in hand: ports, live values and the wire to the lamp](../images/hover-card.jpg)
 
 With no tool in your hand you still get a small card when you look at a part from close by.
 
@@ -112,7 +112,7 @@ A gate takes values on its inputs and puts a result on its outputs. The **Toggle
 5. Wire the gate's output `Out` to the lamp's input `On`. An input holds one wire, so the new wire replaces the one from the button.
 6. Press the button. The lamp stays on. Press again and it goes off.
 
-<!-- picture to come: ![Button, Toggle gate and Lamp in a row with two wires](../images/toggle-gate.jpg) -->
+![Button, Toggle gate and Lamp in a row with two wires](../images/toggle-gate.jpg)
 
 `Pressed` is a Trigger output: it pulses on every press. The gate's second input, `Reset`, sets `Out` to false.
 

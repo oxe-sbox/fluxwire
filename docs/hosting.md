@@ -10,7 +10,7 @@ FluxWire has one settings window, titled **FluxWire settings**. Open it in eithe
 - Open Sandbox's context menu (`C` unless you bound another key). On the bar along its top, open **FluxWire** and click **Settings…**.
 - Open the FluxWire tab in the spawn menu with no FluxWire tool picked and click **Open the settings**.
 
-<!-- picture to come: ![The FluxWire settings window on the host, with the Server section open on the Chips page](../images/settings-window.jpg) -->
+![The FluxWire settings window on the host, with the Server section open on the Chips page](../images/settings-window.jpg)
 
 The rail on the left has a **Search settings…** box and two sections:
 
@@ -158,7 +158,7 @@ A paused player's parts stand still and say so on their cards ("Paused: over bud
 
 Open it from the context menu: the **FluxWire Admin** tile on the left, or **FluxWire**, **Admin…** on the bar.
 
-<!-- picture to come: ![The FluxWire Admin window on the Players page with one player picked and their drawer open](../images/admin-window.jpg) -->
+![The FluxWire Admin window on the Players page with one player picked and their drawer open](../images/admin-window.jpg)
 
 The window is for staff: the host, players with Sandbox's admin permission, and players with the trust level **Moderator**. Anyone else reads "For staff only".
 

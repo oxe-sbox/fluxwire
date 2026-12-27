@@ -69,7 +69,7 @@ The tool's text reads "{count} inputs picked: click an output to wire them all, 
 
 While a wire is waiting for its second end, click a wall, the floor or a prop to put a corner there. The corner lies on the surface. A wire takes up to 16 corners.
 
-<!-- picture to come: ![The Wire tool with one end clicked and three corners placed along a wall](../images/wire-corners.jpg) -->
+![The Wire tool with one end clicked and three corners placed on the floor](../images/wire-corners.jpg)
 
 Corners belong to the part at the input end of the wire and move with it.
 
@@ -187,7 +187,7 @@ The Debugger pins parts so their live values stay at the edge of your screen. It
 
 You can watch up to 8 parts. One more makes room by dropping the oldest. The pinned cards stay on screen with any tool in hand. They hide while the spawn menu or the schematic is open.
 
-<!-- picture to come: ![Four parts pinned by the Debugger, their cards at the right edge of the screen](../images/debugger-pins.jpg) -->
+![Three parts pinned by the Debugger, their cards at the right edge of the screen](../images/debugger-pins.jpg)
 
 **Screen side** and **Debugger size** are in the FluxWire settings window.
 

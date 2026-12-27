@@ -51,7 +51,7 @@ Open the spawn menu, go to its FluxWire tab and pick the Chip tool. The tool doe
 
 The usual round: right click to open the editor, write the script, then left click in the world to place the chip. To change a chip later, right click it, edit its script, and left click it again. Once you have clicked a chip, the editor's **Upload** button does the same without leaving the editor.
 
-<!-- picture to come: ![The Chip tool aimed at a placed chip, with its two actions shown](../../images/chip-tool.jpg) -->
+![The Chip tool aimed at a placed chip, with its two actions shown](../../images/chip-tool.jpg)
 
 A chip that gets a new script starts over: the script runs again from the top, and what the old script made in the world (props, holograms, sounds) is removed.
 
@@ -96,7 +96,7 @@ The **Reference** button opens the reference in a tab of its own. F1 on a word i
 | Coding with an AI | A prompt to copy, see below. |
 | Libraries, events, value types, handle types, enums | Every name a script can use, with its signature and a description. A search box finds a name or a word. |
 
-<!-- picture to come: ![The reference open in the chip editor](../../images/chip-editor-reference.jpg) -->
+![The reference open in the chip editor](../../images/chip-editor-reference.jpg)
 
 ### Copying the AI prompt
 
@@ -139,7 +139,7 @@ Out.Value = A.Value * 2
 
 Try it: wire a Constant or a Dial into A and wire Out into a Display. Out does not follow. The script ran once, top to bottom, when the chip was placed, and at that time A was still 0.
 
-<!-- picture to come: ![A chip between a Dial and a Display, with wires on its ports](../../images/chip-first-script.jpg) -->
+![A chip between a Dial and a Display, with wires on its ports](../../images/chip-first-script.jpg)
 
 ### Step 2: react to a change
 
@@ -286,7 +286,7 @@ Every FluxWire part has a Link output. Wire it into a Link input and the chip ho
 
 Look at a chip with a FluxWire tool in your hands to see its card: its ports and the values they hold right now.
 
-<!-- picture to come: ![The card of a chip, with its ports and their live values](../../images/chip-card.jpg) -->
+![The card of a chip, with its ports and their live values](../../images/chip-card.jpg)
 
 ## Events
 
@@ -788,7 +788,7 @@ The host sets the first three. The numbers here are the ones a server starts wit
 
 `Chat.Tell(text)` is different from `print`: it writes a line into the owner's chat with the chip's name in front, and it can be refused. It takes at most two lines a second.
 
-<!-- picture to come: ![The console of the chip editor with printed lines and the reason a chip stopped](../../images/chip-editor-console.jpg) -->
+![The console of the chip editor with printed lines and the reason a chip stopped](../../images/chip-editor-console.jpg)
 
 > [!NOTE]
 > A print in every round of a loop floods the console. Print when something changes.
