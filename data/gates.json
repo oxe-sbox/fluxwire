@@ -1,0 +1,8697 @@
+[
+ {
+  "id": "const.values",
+  "title": "Constant",
+  "category": "Constant",
+  "description": "Outputs fixed values. One part can hold several values of different types.",
+  "flags": "Configurable",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.add",
+  "title": "Add",
+  "category": "Math",
+  "description": "A + B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.sub",
+  "title": "Subtract",
+  "category": "Math",
+  "description": "A - B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.mul",
+  "title": "Multiply",
+  "category": "Math",
+  "description": "A * B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.div",
+  "title": "Divide",
+  "category": "Math",
+  "description": "A / B. Dividing by zero gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.mod",
+  "title": "Modulo",
+  "category": "Math",
+  "description": "A mod B, result has the sign of B. B = 0 gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.pow",
+  "title": "Power",
+  "category": "Math",
+  "description": "A raised to B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.min",
+  "title": "Min",
+  "category": "Math",
+  "description": "The smaller of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.max",
+  "title": "Max",
+  "category": "Math",
+  "description": "The larger of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.neg",
+  "title": "Negate",
+  "category": "Math",
+  "description": "-A",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.abs",
+  "title": "Absolute",
+  "category": "Math",
+  "description": "|A|",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.sqrt",
+  "title": "Square Root",
+  "category": "Math",
+  "description": "Square root of A. Negative A gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.floor",
+  "title": "Floor",
+  "category": "Math",
+  "description": "A rounded down.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.ceil",
+  "title": "Ceil",
+  "category": "Math",
+  "description": "A rounded up.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.round",
+  "title": "Round",
+  "category": "Math",
+  "description": "A rounded to the nearest integer, halves away from zero.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.sin",
+  "title": "Sine",
+  "category": "Math",
+  "description": "Sine of A in degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.cos",
+  "title": "Cosine",
+  "category": "Math",
+  "description": "Cosine of A in degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.clamp",
+  "title": "Clamp",
+  "category": "Math",
+  "description": "Value limited to Min..Max. If Min > Max they are swapped.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Min",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.random",
+  "title": "Random",
+  "category": "Math",
+  "description": "On each Generate pulse, outputs a random number in Min..Max.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Generate",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Min",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.avg",
+  "title": "Average",
+  "category": "Math",
+  "description": "(A + B) / 2",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.atan2",
+  "title": "Atan2",
+  "category": "Math",
+  "description": "Angle in degrees of the point with X = B and Y = A.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.angle_diff",
+  "title": "Angle Difference",
+  "category": "Math",
+  "description": "Shortest turn from B to A in degrees, -180..180.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.tan",
+  "title": "Tangent",
+  "category": "Math",
+  "description": "Tangent of A in degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.asin",
+  "title": "Arc Sine",
+  "category": "Math",
+  "description": "Angle in degrees whose sine is A. A is limited to -1..1.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.acos",
+  "title": "Arc Cosine",
+  "category": "Math",
+  "description": "Angle in degrees whose cosine is A. A is limited to -1..1.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.atan",
+  "title": "Arc Tangent",
+  "category": "Math",
+  "description": "Angle in degrees whose tangent is A.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.exp",
+  "title": "Exp",
+  "category": "Math",
+  "description": "e raised to A.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.ln",
+  "title": "Natural Log",
+  "category": "Math",
+  "description": "Natural logarithm of A. A ≤ 0 gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.log10",
+  "title": "Log 10",
+  "category": "Math",
+  "description": "Base-10 logarithm of A. A ≤ 0 gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.sign",
+  "title": "Sign",
+  "category": "Math",
+  "description": "-1 for negative A, 1 for positive, 0 for zero.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.lerp",
+  "title": "Lerp",
+  "category": "Math",
+  "description": "A blended towards B by T: T = 0 gives A, T = 1 gives B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "T",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.map",
+  "title": "Map Range",
+  "category": "Math",
+  "description": "Value moved from the range InMin..InMax to OutMin..OutMax. An empty input range gives OutMin.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "InMin",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "InMax",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "OutMin",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "OutMax",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.to_radians",
+  "title": "Degrees to Radians",
+  "category": "Math",
+  "description": "A in degrees as radians, for a formula that wants radians. The trigonometry gates take degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.to_degrees",
+  "title": "Radians to Degrees",
+  "category": "Math",
+  "description": "A in radians as degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.quadratic",
+  "title": "Quadratic Formula",
+  "category": "Math",
+  "description": "Solves A·x² + B·x + C = 0. X1 is the larger solution, X2 the smaller; Real is false and both are 0 when there is none.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "X1",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "X2",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Real",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.from_units",
+  "title": "Units to Metric",
+  "category": "Math",
+  "description": "A length in the game's units (inches) as meters and feet, and a speed in units a second as km/h and mph.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Units",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Meters",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Feet",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Kmh",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Mph",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.to_units",
+  "title": "Metric to Units",
+  "category": "Math",
+  "description": "Meters as the game's units (inches), and km/h as units a second.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Meters",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Kmh",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Units",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "UnitsPerSecond",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "math.delta",
+  "title": "Delta",
+  "category": "Math",
+  "description": "How much In changed since it last changed.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.and",
+  "title": "AND",
+  "category": "Logic",
+  "description": "AND of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.or",
+  "title": "OR",
+  "category": "Logic",
+  "description": "OR of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.xor",
+  "title": "XOR",
+  "category": "Logic",
+  "description": "XOR of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.nand",
+  "title": "NAND",
+  "category": "Logic",
+  "description": "NAND of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.nor",
+  "title": "NOR",
+  "category": "Logic",
+  "description": "NOR of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.xnor",
+  "title": "XNOR",
+  "category": "Logic",
+  "description": "XNOR of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "logic.not",
+  "title": "NOT",
+  "category": "Logic",
+  "description": "True when A is false.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.eq",
+  "title": "Equal",
+  "category": "Compare",
+  "description": "A = B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.neq",
+  "title": "Not Equal",
+  "category": "Compare",
+  "description": "A ≠ B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.lt",
+  "title": "Less",
+  "category": "Compare",
+  "description": "A < B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.le",
+  "title": "Less or Equal",
+  "category": "Compare",
+  "description": "A ≤ B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.gt",
+  "title": "Greater",
+  "category": "Compare",
+  "description": "A > B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.ge",
+  "title": "Greater or Equal",
+  "category": "Compare",
+  "description": "A ≥ B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.in_range",
+  "title": "In Range",
+  "category": "Compare",
+  "description": "True while Value is between Min and Max, ends included.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Min",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "cmp.near",
+  "title": "Nearly Equal",
+  "category": "Compare",
+  "description": "True while A and B differ by no more than Tolerance.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Tolerance",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0.01
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.and",
+  "title": "Bit AND",
+  "category": "Bitwise",
+  "description": "Bits set in both A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.or",
+  "title": "Bit OR",
+  "category": "Bitwise",
+  "description": "Bits set in A or B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.xor",
+  "title": "Bit XOR",
+  "category": "Bitwise",
+  "description": "Bits set in exactly one of A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.shl",
+  "title": "Shift Left",
+  "category": "Bitwise",
+  "description": "A shifted left by B bits (0-31).",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.shr",
+  "title": "Shift Right",
+  "category": "Bitwise",
+  "description": "A shifted right by B bits (0-31), keeping the sign.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "bit.not",
+  "title": "Bit NOT",
+  "category": "Bitwise",
+  "description": "Every bit of A flipped.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "select.if",
+  "title": "If (Number)",
+  "category": "Select",
+  "description": "Then while Condition is true, otherwise Else.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Condition",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Then",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Else",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "select.if_vector",
+  "title": "If (Vector)",
+  "category": "Select",
+  "description": "Then while Condition is true, otherwise Else.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Condition",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Then",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Else",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "select.if_string",
+  "title": "If (String)",
+  "category": "Select",
+  "description": "Then while Condition is true, otherwise Else.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Condition",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Then",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Else",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "select.mux",
+  "title": "Multiplexer",
+  "category": "Select",
+  "description": "Passes on the input chosen by Index: 0 is A, 1 is B, 2 is C, 3 is D.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "select.demux",
+  "title": "Demultiplexer",
+  "category": "Select",
+  "description": "Sends In to the output chosen by Index (0 is A … 3 is D); the others are 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.compose",
+  "title": "Compose Vector",
+  "category": "Vector",
+  "description": "Builds a vector from X, Y and Z.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "X",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Y",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Z",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.split",
+  "title": "Split Vector",
+  "category": "Vector",
+  "description": "Splits a vector into X, Y and Z.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "X",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Y",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Z",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.add",
+  "title": "Add Vectors",
+  "category": "Vector",
+  "description": "A + B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.sub",
+  "title": "Subtract Vectors",
+  "category": "Vector",
+  "description": "A - B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.scale",
+  "title": "Scale Vector",
+  "category": "Vector",
+  "description": "Vector multiplied by Factor.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Vector",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Factor",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.length",
+  "title": "Vector Length",
+  "category": "Vector",
+  "description": "Length of the vector.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.normalize",
+  "title": "Normalize",
+  "category": "Vector",
+  "description": "The vector scaled to length 1. A zero vector stays zero.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.dot",
+  "title": "Dot Product",
+  "category": "Vector",
+  "description": "A · B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.cross",
+  "title": "Cross Product",
+  "category": "Vector",
+  "description": "A × B",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.distance",
+  "title": "Distance",
+  "category": "Vector",
+  "description": "Distance between A and B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.negate",
+  "title": "Negate Vector",
+  "category": "Vector",
+  "description": "The vector pointing the opposite way.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.lerp",
+  "title": "Lerp Vectors",
+  "category": "Vector",
+  "description": "A blended towards B by T: T = 0 gives A, T = 1 gives B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "T",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.clamp_length",
+  "title": "Limit Length",
+  "category": "Vector",
+  "description": "The vector shortened to Max if it is longer.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.to_angles",
+  "title": "Direction to Angles",
+  "category": "Vector",
+  "description": "Pitch and yaw in degrees of a direction. Pitch is positive downwards, as in the game.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Direction",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Pitch",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Yaw",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.from_angles",
+  "title": "Angles to Direction",
+  "category": "Vector",
+  "description": "The direction of length 1 that Pitch and Yaw (degrees) point in.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Pitch",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Yaw",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Direction",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.angle_normalize",
+  "title": "Normalize Angles",
+  "category": "Vector",
+  "description": "Pitch, yaw and roll each brought into -180..180 degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.angle_delta",
+  "title": "Angle Delta",
+  "category": "Vector",
+  "description": "The shortest turn from B to A, for pitch, yaw and roll each, -180..180 degrees.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "vec.angle_directions",
+  "title": "Angles to Axes",
+  "category": "Vector",
+  "description": "The directions of length 1 that something turned by pitch, yaw and roll (degrees) has as forward, right and up.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Forward",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Right",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Up",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.concat",
+  "title": "Concatenate",
+  "category": "String",
+  "description": "A followed by B.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.length",
+  "title": "Length",
+  "category": "String",
+  "description": "Number of characters.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.upper",
+  "title": "Upper Case",
+  "category": "String",
+  "description": "In converted to upper case.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.lower",
+  "title": "Lower Case",
+  "category": "String",
+  "description": "In converted to lower case.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.equal",
+  "title": "Equal",
+  "category": "String",
+  "description": "True when A and B are identical (case-sensitive).",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.from_number",
+  "title": "Number to String",
+  "category": "String",
+  "description": "Value formatted with up to Decimals decimal places (0-6).",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Decimals",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 2
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.substring",
+  "title": "Substring",
+  "category": "String",
+  "description": "Length characters of In starting at Start (0-based). Out-of-range parts are cut.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Start",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Length",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.contains",
+  "title": "Contains",
+  "category": "String",
+  "description": "True when In contains Search (case-sensitive). An empty Search is always found.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Search",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.find",
+  "title": "Find",
+  "category": "String",
+  "description": "Position of the first Search in In (0-based), or -1 when it is not there.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Search",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.replace",
+  "title": "Replace",
+  "category": "String",
+  "description": "In with every Search replaced by With. An empty Search changes nothing.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Search",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "With",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.trim",
+  "title": "Trim",
+  "category": "String",
+  "description": "In without spaces at its start and end.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "str.to_number",
+  "title": "String to Number",
+  "category": "String",
+  "description": "The number written in In; anything that is not a number gives 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.timer",
+  "title": "Timer",
+  "category": "Time",
+  "description": "Counts seconds while Run is true. Reset sets it back to 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Run",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Elapsed",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.clock",
+  "title": "Clock",
+  "category": "Time",
+  "description": "Pulses Tick every Interval seconds while Enable is true.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Enable",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Interval",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Tick",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.delay",
+  "title": "Delay",
+  "category": "Time",
+  "description": "Repeats every change of In after Seconds.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Seconds",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.pulse",
+  "title": "Pulse",
+  "category": "Time",
+  "description": "Out is true for Seconds after every Start pulse. A new pulse starts the time again.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Start",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Seconds",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.smooth",
+  "title": "Smooth",
+  "category": "Time",
+  "description": "Out follows Target, changing by at most Rate per second.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Target",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Rate",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.rate",
+  "title": "Rate of Change",
+  "category": "Time",
+  "description": "How fast In is changing, per second. 0 while it holds still.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "time.integrate",
+  "title": "Integrate",
+  "category": "Time",
+  "description": "Adds In to Out every second, bit by bit. Reset sets Out to 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.latch",
+  "title": "Latch",
+  "category": "Memory",
+  "description": "Stores Data whenever Store pulses.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Data",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Store",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.toggle",
+  "title": "Toggle",
+  "category": "Memory",
+  "description": "Flips Out on every Toggle pulse. Reset sets it false.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Toggle",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.counter",
+  "title": "Counter",
+  "category": "Memory",
+  "description": "Counts Increment and Decrement pulses. Reset sets it to 0.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Increment",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Decrement",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.sample_hold",
+  "title": "Sample & Hold",
+  "category": "Memory",
+  "description": "Follows In while Hold is false, keeps the last value while Hold is true.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Hold",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.sr_latch",
+  "title": "SR Latch",
+  "category": "Memory",
+  "description": "Out turns true on Set and false on Reset, and stays that way. Reset wins if both are true.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Set",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.ram",
+  "title": "RAM",
+  "category": "Memory",
+  "description": "64 numbered cells. A Write pulse stores Data at Address; Out always shows the cell at Address. Clear empties all.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Address",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Data",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Write",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Clear",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "mem.min_max",
+  "title": "Min / Max",
+  "category": "Memory",
+  "description": "The smallest and largest value In has had since the last Reset.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Min",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "edge.rising",
+  "title": "Rising Edge",
+  "category": "Edge",
+  "description": "Pulses when In turns true.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Pulse",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "edge.falling",
+  "title": "Falling Edge",
+  "category": "Edge",
+  "description": "Pulses when In turns false.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Pulse",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "edge.change",
+  "title": "On Change",
+  "category": "Edge",
+  "description": "Pulses whenever In changes.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Pulse",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.owner",
+  "title": "Entity Owner",
+  "category": "Entity",
+  "description": "The player a prop or an NPC belongs to. Nothing for a player, and for what nobody owns.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Owner",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.self",
+  "title": "Self",
+  "category": "Entity",
+  "description": "Self is the prop this gate sits on; nothing on the map. Owner is the player who placed the gate.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Self",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Owner",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.kind",
+  "title": "Entity Kind",
+  "category": "Entity",
+  "description": "What the entity is. Kind is Player, NPC, Prop, Vehicle or Other as text; Valid is true while there is a thing at all.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "IsPlayer",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "IsNpc",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "IsProp",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "IsVehicle",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Kind",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.only",
+  "title": "Entity Filter",
+  "category": "Entity",
+  "description": "Hands the entity on at the output of its kind and nothing at the others: a finder that looks for everything, sorted into players, NPCs, props and vehicles.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Player",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Npc",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Prop",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Vehicle",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.name",
+  "title": "Entity Name",
+  "category": "Entity",
+  "description": "A player's name, an NPC's or an object's. SteamId only a player has.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Name",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SteamId",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.position",
+  "title": "Entity Position",
+  "category": "Entity",
+  "description": "Where the entity is and how it is turned: Angles are pitch, yaw and roll in degrees, a player's are where they look.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.velocity",
+  "title": "Entity Velocity",
+  "category": "Entity",
+  "description": "Where the entity moves and how fast, in units a second.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Velocity",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Speed",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.health",
+  "title": "Entity Health",
+  "category": "Entity",
+  "description": "Health of a player, an NPC or a prop that can break. Armor only a player has. Alive is true while health is above 0.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Health",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "MaxHealth",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Armor",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Alive",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.aim",
+  "title": "Entity Aim",
+  "category": "Entity",
+  "description": "The eyes of a player or an NPC and the direction they look in; zero for objects.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "EyePosition",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "AimDirection",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.body",
+  "title": "Entity Body",
+  "category": "Entity",
+  "description": "A prop's mass in kg, whether it is frozen, and the path of its model. Players have neither mass nor model path.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Mass",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Frozen",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Model",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.server",
+  "title": "Server Info",
+  "category": "Entity",
+  "description": "The server's name, its map, how many players it takes, and the gravity of its world in units a second squared.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Name",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Map",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "MaxPlayers",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Gravity",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.players",
+  "title": "Players",
+  "category": "Entity",
+  "description": "Everyone on the server as an array of entities, in the order they joined.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Players",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.nearest",
+  "title": "Nearest Entity",
+  "category": "Entity",
+  "description": "The entity of the array that is closest to Position. Index is its place in the array, 0 for an array without entities.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Distance",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.kinds",
+  "title": "Entity Array Filter",
+  "category": "Entity",
+  "description": "Sorts the entities of an array by kind: one array each for players, NPCs, props and vehicles.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Players",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Npcs",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Props",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Vehicles",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.same",
+  "title": "Same Entity",
+  "category": "Entity",
+  "description": "True while A and B are the same thing. Nothing on either side is never the same.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.select",
+  "title": "Entity Select",
+  "category": "Entity",
+  "description": "B while UseB is true, else A.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "UseB",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "A",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "ent.latch",
+  "title": "Entity Latch",
+  "category": "Entity",
+  "description": "Keeps the entity that was on In when Store pulsed. Clear forgets it.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "In",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Store",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Clear",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.numbers",
+  "title": "Number Array",
+  "category": "Array",
+  "description": "Makes an array of its wired inputs, A first. An input without a wire is no element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "E",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "F",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "G",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "H",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.strings",
+  "title": "String Array",
+  "category": "Array",
+  "description": "Makes an array of its wired inputs, A first. An input without a wire is no element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "E",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "F",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "G",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "H",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.vectors",
+  "title": "Vector Array",
+  "category": "Array",
+  "description": "Makes an array of its wired inputs, A first. An input without a wire is no element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "E",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "F",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "G",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "H",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.entities",
+  "title": "Entity Array",
+  "category": "Array",
+  "description": "Makes an array of its wired inputs, A first. An input without a wire is no element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "E",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "F",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "G",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "H",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.get_number",
+  "title": "Array Get (Number)",
+  "category": "Array",
+  "description": "The element at Index; 1 is the first. Valid is false when there is none there, or one of another type.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.get_string",
+  "title": "Array Get (String)",
+  "category": "Array",
+  "description": "The element at Index; 1 is the first. Valid is false when there is none there, or one of another type.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Value",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.get_vector",
+  "title": "Array Get (Vector)",
+  "category": "Array",
+  "description": "The element at Index; 1 is the first. Valid is false when there is none there, or one of another type.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Value",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.get_entity",
+  "title": "Array Get (Entity)",
+  "category": "Array",
+  "description": "The element at Index; 1 is the first. Valid is false when there is none there, or one of another type.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Value",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.find_number",
+  "title": "Array Find (Number)",
+  "category": "Array",
+  "description": "Where Value stands in the array: Index is its first position, 0 when it is not in there.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Found",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.find_string",
+  "title": "Array Find (String)",
+  "category": "Array",
+  "description": "Where Value stands in the array: Index is its first position, 0 when it is not in there.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Found",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.find_entity",
+  "title": "Array Find (Entity)",
+  "category": "Array",
+  "description": "Where Value stands in the array: Index is its first position, 0 when it is not in there.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Index",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Found",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.count",
+  "title": "Array Count",
+  "category": "Array",
+  "description": "How many elements the array holds. Empty is true for none.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Empty",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.join",
+  "title": "Array Join",
+  "category": "Array",
+  "description": "A followed by B as one array. What goes beyond 64 elements is cut off.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "A",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.slice",
+  "title": "Array Slice",
+  "category": "Array",
+  "description": "Count elements of the array, starting at From. From 1 is the first element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "From",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.sum",
+  "title": "Array Sum",
+  "category": "Array",
+  "description": "Adds up the numbers in the array and tells the smallest, the largest and their average. Elements that are no numbers are left out; Count says how many counted.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Sum",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Min",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Max",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Average",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.text_join",
+  "title": "Array to Text",
+  "category": "Array",
+  "description": "The elements written one after another, Separator between them: a list of names for a Text Screen.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Array",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Separator",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.text_split",
+  "title": "Text to Array",
+  "category": "Array",
+  "description": "Cuts Text at every Separator into an array of texts. Without a separator every character is an element.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Separator",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Out",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "array.entity_list",
+  "title": "Entity List",
+  "category": "Array",
+  "description": "A list of entities that is kept: Add puts the wired entity on it once, Remove takes it off, Clear empties it. Up to 64; what is gone from the world stays until removed or cleared.",
+  "flags": "None",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Add",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Remove",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Clear",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Entities",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.button",
+  "title": "Button",
+  "category": "Input & Output",
+  "description": "On while held (or toggled on); Pressed pulses on every press. Count is the number of presses, User who pressed last. Value is its on or off value, set in its tool.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Pressed",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "User",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.key",
+  "title": "Key Input",
+  "category": "Input & Output",
+  "description": "Follows a keyboard key of the player who placed it. Value is 1 while the key is held and -1 while its second key is; in ramp mode holding a key moves Value between its limits, and Reset puts it back to its start.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Down",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Pressed",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.signal_bridge",
+  "title": "Signal Bridge",
+  "category": "Advanced",
+  "description": "Connects to Sandbox's own Wire tool: SendA/SendB drive Sandbox inputs, ReceiveA/ReceiveB carry Sandbox outputs.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "SendA",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendB",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "ReceiveA",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "ReceiveB",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.ranger",
+  "title": "Ranger",
+  "category": "Detection",
+  "description": "Measures the distance to whatever is in front of it. Normal is the surface's direction where it hit, Entity what it hit. Length above 0 reaches that far instead of the range it was placed with. Its tool can make it read 0 without a hit, pass through the map, or end on water.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Length",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Distance",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Hit",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Normal",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.gps",
+  "title": "GPS",
+  "category": "Detection",
+  "description": "Its own position in the world.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.speedometer",
+  "title": "Speedometer",
+  "category": "Detection",
+  "description": "How fast it is moving, and how fast it turns (degrees a second around each axis). Its tool sets the unit and whether Velocity counts along its own axes.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Speed",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Velocity",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "AngularVelocity",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.gyroscope",
+  "title": "Gyroscope",
+  "category": "Detection",
+  "description": "Its own rotation in degrees. Angles is all three as one vector.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Pitch",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Yaw",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Roll",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.lamp",
+  "title": "Lamp",
+  "category": "Visuals",
+  "description": "Lights up while On. Color is RGB 0-1; unconnected uses the lamp's own color.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Brightness",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "Color",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.indicator",
+  "title": "Indicator",
+  "category": "Visuals",
+  "description": "A small light that fades between two colors as Value goes from 0 to 1. A wired Color (RGB 0-1) takes the place of the second one. Casts no light.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Color",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.display",
+  "title": "Display",
+  "category": "Screens",
+  "description": "Shows Value, or Text when Text is not empty; with two values on, Value2 below it.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Value2",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.text_screen",
+  "title": "Text Screen",
+  "category": "Screens",
+  "description": "Shows Text in lines; <br> or a newline starts the next one. While Text is empty, the text set in its tool. Color and Background are RGB 0-1; unconnected uses the screen's own.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Color",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Background",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.sound",
+  "title": "Sound Emitter",
+  "category": "Other",
+  "description": "Plays its sound once on every Play pulse, and over and over while On is true; Stop ends it. Pitch 1 is normal. A text wired to Sound names another of the game's sound events, such as sounds/error.sound, in place of the one picked in its tool. Duration is the sound's length in seconds, Playing is true while it is heard.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Play",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Pitch",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "Volume",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Stop",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Sound",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Duration",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Playing",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.thruster",
+  "title": "Thruster",
+  "category": "Physics",
+  "description": "Pushes what it is attached to into the surface it was placed on. Force is -1..1 of its strength.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Force",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.vector_thruster",
+  "title": "Vector Thruster",
+  "category": "Physics",
+  "description": "Pushes what it is attached to along the Force vector, scaled by its strength and by Mul.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Force",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Mul",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.freezer",
+  "title": "Freezer",
+  "category": "Physics",
+  "description": "Freezes a prop while Freeze is true. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Set to the whole contraption, it freezes everything joined to that prop that is yours.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Freeze",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.water_sensor",
+  "title": "Water Sensor",
+  "category": "Detection",
+  "description": "Whether it is under water, and how far below the surface.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "InWater",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Depth",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.text_receiver",
+  "title": "Text Receiver",
+  "category": "Input & Output",
+  "description": "Hears the chat: Message is the last message a player wrote, Player who wrote it, and Received pulses for each one.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Message",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Player",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Received",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.keyboard",
+  "title": "Keyboard",
+  "category": "Input & Output",
+  "description": "Use it and your keys go to the wires instead of the game, until you press Esc. Key is the key pressed last, Held the keys held now, Text the line typed so far.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Kick",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "InUse",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "User",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Key",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Pressed",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Held",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entered",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.keypad",
+  "title": "Keypad",
+  "category": "Input & Output",
+  "description": "Look at a key and use it to type a code: * takes it back, # enters it. Valid goes on for a while when the code is right, Invalid when it is not; User is who typed it.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Invalid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "User",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.text_input",
+  "title": "Text Input",
+  "category": "Input & Output",
+  "description": "Use it to type a text. Submitted pulses when a text is entered, User is who entered it.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Submitted",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "User",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.dial",
+  "title": "Dial",
+  "category": "Input & Output",
+  "description": "A number you step up by using it, and down by using it while holding run. Reset sets it back to where it started, a wired Set moves it to that number whenever it changes. User is who turned it last.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Set",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Changed",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "User",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.radio",
+  "title": "Radio",
+  "category": "Input & Output",
+  "description": "Sends SendA-SendD to every radio on the same channel, without wires. A-D carry what the others send. A wired Channel replaces the one it was placed with.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "SendA",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendB",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendC",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendD",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Channel",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.target_finder",
+  "title": "Target Finder",
+  "category": "Detection",
+  "description": "Finds the nearest player, NPC or prop in range, as its Targets setting says. Entity is the target itself, for an Entity Probe or the Entity gates. Count is how many are in range, Entities all of them as an array, the nearest first. While Hold is true it keeps its target as long as that stays in range.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Hold",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Found",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Distance",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entities",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.trigger",
+  "title": "Trigger",
+  "category": "Detection",
+  "description": "Watches a box standing on it. Occupied while a player, NPC or prop is inside, as its Looks for setting says; Count is how many. Entity is who came in last, Entities all of them in the order they came. Entered and Left pulse when someone comes or goes. Its tool can move the box away from the part.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Occupied",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entities",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entered",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Left",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.entity_probe",
+  "title": "Entity Probe",
+  "category": "Detection",
+  "description": "Tells everything about one thing: the entity wired to Entity (from a Target Finder, a Ranger, a Pod Controller), or with nothing wired the object it sits on. Kind is Player, NPC, Prop, Vehicle or Other; SteamId only a player has; Owner is the player a prop belongs to. With its tool's right click it reads another prop of yours instead.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Health",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Mass",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Speed",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Owner",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Name",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Frozen",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Valid",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Kind",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SteamId",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Velocity",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "MaxHealth",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Armor",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Model",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "EyePosition",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "AimDirection",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.damage_sensor",
+  "title": "Damage Sensor",
+  "category": "Detection",
+  "description": "Hit pulses when the prop it sits on or a prop linked to it takes damage — right click the sensor with its tool, then props of yours, to link them. Damage is the last hit, Total the sum, Position where it struck, Attacker who dealt it. Reset sets Total back to 0.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Hit",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Damage",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Total",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Attacker",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.hud",
+  "title": "HUD Indicator",
+  "category": "Visuals",
+  "description": "Shows Value, or Text when Text is not empty, on the screen of the player who placed it, and of whoever sits in a seat of the same contraption. Its tool gives the value a unit, decimals, a colour and a bar.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Value",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Text",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Show",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.colorer",
+  "title": "Colorer",
+  "category": "Visuals",
+  "description": "Tints a prop. Color is RGB 0-1, Alpha 0-1. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to, and gives it its own colour back when it leaves. Set to paint along a beam, it paints the prop of yours its beam ends on at every Fire pulse instead, and that colour stays.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Color",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Alpha",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Fire",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.grabber",
+  "title": "Grabber",
+  "category": "Physics",
+  "description": "Welds the prop in front of it to itself while Grab is true and lets go when it turns false: the hand of a crane or a claw. Only props you may edit, never a player. Its tool can take gravity off what it holds.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Grab",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Holding",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.trail",
+  "title": "Trail",
+  "category": "Visuals",
+  "description": "Draws a trail behind itself wherever it moves. Unwired it is on, in the colour, length and width it was placed with; On switches it, Color is RGB 0-1, Length is seconds, Width is in units.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Color",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Length",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Width",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.teleporter",
+  "title": "Teleporter",
+  "category": "Physics",
+  "description": "Moves the prop it sits on, with everything joined to it, to Position when Teleport pulses, and with Angles wired turns it to those angles. Only props of yours. Ready is false while it rests after a jump; Teleported pulses when it has moved, Failed when a jump was refused. Acts on the entity wired to Entity instead of the prop it sits on.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Teleport",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Angles",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Ready",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Teleported",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Failed",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.forcer",
+  "title": "Forcer",
+  "category": "Physics",
+  "description": "Pushes whatever is in front of it. Force is -1..1 of its strength; negative pulls. Length above 0 reaches that far instead of the range it was placed with. Its tool sets whether it pushes at the point its beam ends on or through the middle, and whether it recoils.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Force",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Length",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.turret",
+  "title": "Turret",
+  "category": "Other",
+  "description": "Fires along its barrel while Fire is true, at the rate, damage and spread set when it was placed; Shoot fires once per pulse, no faster than that rate. Damage counts as its owner's: the server's PvP rule applies. Fired pulses with every shot; HitEntity and HitPos are what and where its last shot hit.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Fire",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Shoot",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Fired",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "HitEntity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "HitPos",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.explosive",
+  "title": "Explosive",
+  "category": "Physics",
+  "description": "Explodes when Detonate turns true, and is gone. Damage counts as its owner's: the server's PvP rule applies. Set to chain reaction in its tool, an explosion that reaches it sets it off too.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Detonate",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.gimbal",
+  "title": "Gimbal",
+  "category": "Physics",
+  "description": "While On, turns itself so its top points at Target — and with it the parts placed on it, such as a turret. With a turn speed set in its tool it turns that fast and no faster; OnTarget is true once it points there.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Target",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "OnTarget",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.weight",
+  "title": "Weight",
+  "category": "Physics",
+  "description": "Sets the mass of a prop of yours, in kg, while Weight is above 0; 0 gives the prop its own mass back. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Mass is what the prop weighs now.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Weight",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Mass",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.igniter",
+  "title": "Igniter",
+  "category": "Other",
+  "description": "Sets fire to what is in front of it when Ignite turns true: a prop, an NPC or a vehicle, never a player. What burns already goes on burning. An Extinguish pulse puts out what is in front of it. With a burn time set in its tool it puts its own fire out after that long.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Ignite",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Extinguish",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.painter",
+  "title": "Decal Painter",
+  "category": "Visuals",
+  "description": "Paints its decal where its beam ends on every Paint pulse, at most ten a second: on the map or on a prop of yours, never on a player. It keeps its newest decals and takes the oldest away; Clear takes all of them. Count is how many there are.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Paint",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Clear",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.wheel",
+  "title": "Wheel",
+  "category": "Physics",
+  "description": "A wheel on an axle, joined to the prop it was placed on. Throttle is -1..1 of its speed, Brake holds it, Steer is -1..1 of its steer angle. RPM is how fast it turns.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Throttle",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Brake",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Steer",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "RPM",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.oscilloscope",
+  "title": "Oscilloscope",
+  "category": "Screens",
+  "description": "Draws a glowing trace of the point X, Y (-1 to 1 each, 0 in the middle) over the last seconds, like Wiremod's oscilloscope. While Pause is true the trace stands still.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "X",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Y",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Pause",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.pixel_screen",
+  "title": "Chip Screen",
+  "category": "Screens",
+  "description": "Shows the pictures a chip draws with its Render library. Wire Link into a Screen input of the chip, or place the screen on the chip or the chip on the screen: the chip shows a picture with screen:Show( Render.Frame() ) and hears a touch with screen.Touched. 512 by 384 units, shapes, lines and text; only what changed in a picture crosses the network. Pressing use on it is a touch.",
+  "flags": "ExternalOutputs",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Screen",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.materializer",
+  "title": "Materializer",
+  "category": "Visuals",
+  "description": "Gives a prop the material picked in its tool, or the one named in Material, a .vmat path such as materials/dev/black_grid_8.vmat; empty gives it its own back. Acts on the entity wired to Entity; with nothing wired, on the prop it sits on, or the one its tool's right click linked it to. Set to paint along a beam, it gives the material to the prop of yours its beam ends on at every Paint pulse instead, and it stays.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Material",
+    "type": "String",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Paint",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.pod",
+  "title": "Pod Controller",
+  "category": "Input & Output",
+  "description": "The keys of whoever sits in a seat of the same contraption (welded or linked to it), like Wiremod's Pod Controller. Driver is who sits, AimPos where they look. Eject throws them out of the seat. Link is the controller itself: one wire into a chip's Link input, which then reads every key through Output. Linked to a seat with its tool's right click, only that seat counts.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Eject",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "W",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "A",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "S",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Space",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Shift",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Duck",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Mouse1",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Mouse2",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "R",
+    "type": "Bool",
+    "group": "keys",
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Active",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Driver",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "AimPos",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.prop_spawner",
+  "title": "Prop Spawner",
+  "category": "Physics",
+  "description": "Spawns a copy of the prop it sits on when Spawn pulses, like Wiremod's Prop Spawner: above itself, or at Position when that is wired. Only props of yours are copied. The copies are your props; they go with the part, on Clear, and after the seconds set in the tool.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Spawn",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Clear",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Entity",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Count",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Last",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Props",
+    "type": "Array",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.eye_pod",
+  "title": "Eye Pod",
+  "category": "Input & Output",
+  "description": "The mouse movement of whoever sits in a seat of the same contraption (welded or linked to it), like Wiremod's Eye Pod: aim a turret from the driver's seat. X and Y are the movement since the last reading, SumX and SumY add it up from the moment the driver sat down. Linked to a seat with its tool's right click, only that seat counts.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Reset",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "X",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Y",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SumX",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SumY",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Active",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.camera",
+  "title": "Cam Controller",
+  "category": "Visuals",
+  "description": "While On, moves the view of whoever sits in a seat of the same contraption to Position, looking along Direction, like Wiremod's Cam Controller; with no seat on it, its owner's view. Unwired, it looks out of its own face. FOV above 0 sets the field of view.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Position",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Direction",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "FOV",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Viewing",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "HitPos",
+    "type": "Vector",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.plug",
+  "title": "Plug",
+  "category": "Input & Output",
+  "description": "The loose end of a connection without a wire between two contraptions, like Wiremod's plug. While a Socket holds it, SendA-SendD come out of the socket's A-D and the socket's SendA-SendD out of its own A-D.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "SendA",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendB",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendC",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendD",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Connected",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.socket",
+  "title": "Socket",
+  "category": "Input & Output",
+  "description": "Holds a Plug of yours that comes close enough and carries four numbers each way while it does, like Wiremod's socket: SendA-SendD come out of the plug's A-D, the plug's SendA-SendD out of its own A-D. A Release pulse or a use on the socket lets the plug go.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "SendA",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendB",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendC",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "SendD",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Release",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "A",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "B",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "C",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "D",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Connected",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.hoverball",
+  "title": "Hoverball",
+  "category": "Physics",
+  "description": "Holds what it is attached to at a height while On, like Wiremod's hoverball: gravity does not pull on it then. It holds the height it has when it is switched on, Climb moves that height up and down, and a new Target is the height itself, in world units. Height is where it is, Target the height it holds.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "On",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 1
+   },
+   {
+    "name": "Target",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Climb",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Height",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Target",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.clutch",
+  "title": "Clutch",
+  "category": "Physics",
+  "description": "Friction against turning between the prop it sits on and the prop it is linked to with its tool's right click, like Wiremod's clutch. A Grip of 0 lets the two turn freely against each other, 1 holds them with all its strength; nothing holds where they are. Placed on the world it brakes the linked prop. Slip is how fast the two turn against each other.",
+  "flags": "NotifyHost, ExternalOutputs",
+  "inputs": [
+   {
+    "name": "Grip",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Slip",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.user",
+  "title": "User",
+  "category": "Other",
+  "description": "Presses what is in front of it — a button, a door — while Fire is true, as a player holding Use. Seats only take players.",
+  "flags": "NotifyHost",
+  "inputs": [
+   {
+    "name": "Fire",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   }
+  ],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.property",
+  "title": "Property Link",
+  "category": "Advanced",
+  "description": "Reads one property of the object it sits on as Value. Wiring Set writes it, if the server allows writing.",
+  "flags": "NotifyHost, ExternalOutputs, Configurable",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "io.sandbox_link",
+  "title": "Sandbox Link",
+  "category": "Advanced",
+  "description": "Sandbox's own parts (thruster, wheel, motor, hoverball, hydraulic, light, emitter, dynamite, TV, button, seat) take FluxWire's wires directly: point the Wire tool at one and its Sandbox inputs and outputs are its ports, with the part itself as the output Entity. This tool places a Signal Bridge for everything else, to connect with Sandbox's own Wire tool.",
+  "flags": "NotifyHost, ExternalOutputs, Configurable, NoLink",
+  "inputs": [],
+  "outputs": []
+ },
+ {
+  "id": "io.screen",
+  "title": "Screen",
+  "category": "Screens",
+  "description": "Shows a layout of texts, boxes, bars, circles and lines. Every property of a shape can follow a wire input. Pressing use on it is a touch: TouchX and TouchY say where, in the layout's units, Touched pulses, Touching stays on while held, Toucher names who.",
+  "flags": "NotifyHost, ExternalOutputs, Configurable",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "TouchX",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "TouchY",
+    "type": "Number",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Touching",
+    "type": "Bool",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Touched",
+    "type": "Trigger",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Toucher",
+    "type": "Entity",
+    "group": null,
+    "role": "None",
+    "default": 0
+   },
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ },
+ {
+  "id": "chip.lua",
+  "title": "Chip",
+  "category": "Chips & Gates",
+  "description": "Runs a Lua script. The script declares the chip's inputs and outputs.",
+  "flags": "NotifyHost, ExternalOutputs, Configurable",
+  "inputs": [],
+  "outputs": [
+   {
+    "name": "Link",
+    "type": "Entity",
+    "group": null,
+    "role": "Link",
+    "default": 0
+   }
+  ]
+ }
+]
