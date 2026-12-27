@@ -53,7 +53,7 @@ Calls f and catches errors: returns true and f's results, or false and the error
 
 ### `print(...)`
 
-Writes its arguments to your console, separated by blanks.
+Writes its arguments to your console, with a tab between them.
 
 ```lua
 local A = Chip.Input("A", PortType.Number)
